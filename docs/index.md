@@ -24,7 +24,7 @@ The harness governs when, where, how, and whether it counts as done.
 |----------|-------------|
 | [**Project-Based Learning Guide**](PROJECT-BASED-LEARNING-GUIDE.md) | Full curriculum — 12 concepts, 6 projects, checklists, success criteria |
 | [**Reference Library**](REFERENCES.md) | Curated articles, courses, tools, and benchmarks |
-| [**Starter Templates**](../templates/) | Copy-ready `AGENTS.md`, `feature_list.json`, `init.sh`, and more |
+| [**Starter Templates**](https://github.com/himanshu-nakrani/harness-engineering/tree/main/templates) | Copy-ready `AGENTS.md`, `feature_list.json`, `init.sh`, and more |
 
 ---
 
@@ -67,4 +67,4 @@ feature_list.json
 claude-progress.md
 ```
 
-Templates live in the [templates directory](../templates/) on GitHub.
+Templates live in the [templates directory](https://github.com/himanshu-nakrani/harness-engineering/tree/main/templates) on GitHub.
