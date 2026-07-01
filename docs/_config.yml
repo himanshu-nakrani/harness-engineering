@@ -1,0 +1,9 @@
+title: Harness Engineering
+description: A project-based learning guide for building reliable AI coding agent harnesses
+theme: jekyll-theme-cayman
+markdown: GFM
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
